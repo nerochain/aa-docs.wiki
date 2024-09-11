@@ -3,7 +3,7 @@
 
 
 ## Key Component Specifications
-Entrypoint
+### Entrypoint
 - An intelligent contract that serves as the universal Account Abstraction (AA) infrastructure should be globally unique and responsible for processing UserOperations.
 
 ### Bundler
@@ -31,7 +31,7 @@ A business management platform for paymasters, provided for developers.
 - Provides official paymaster contracts.
 - Implements paymaster templates to support developers in customizing payment strategies (specific capabilities to be determined).
 
-### Price service
+### Price Service
 For Token paymasters, a service is needed to provide the exchange rate between tokens and $NERO, thus calculating how many tokens are required for a specific UserOperation.
 The price service primarily involves the source of the currency prices, so this service needs to be provided by the jp-team.
 
