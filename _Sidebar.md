@@ -1,6 +1,5 @@
 # Access Entry Point
-- [Scan Explorer](https://neroscan.nerochain.io)
-- [AA Developer Platform](https://aa-platform.nerochain.io)
+- [Access Entry Point](https://github.com/nerochain/aa-docs/wiki/Access-Entry-Point)
 
 # AA
 ### Architecture
