@@ -1,15 +1,15 @@
-# Dev Chain
-- RPC: https://devnet.rpc.nerochain.io
-- ChainID:  6660306
+# Testnet Chain
+- RPC: https://rpc-testnet.nerochain.io
+- ChainID:  689
 
 # URLs
-- Explorer(AWS Amplify): https://neroscan.nerochain.io
-- Explorer API: https://neroscan.interface.nerochain.io
-- Platform(AWS Amplify): https://aa-platform.nerochain.io
-- Platform API: https://platform.interface.nerochain.io
+- Explorer: https://testnet.neroscan.io
+- Explorer API: https://api.testnet.neroscan.io
+- Platform(AWS Amplify): https://aa-platform-testnet.nerochain.io/
+- Platform API: https://api-aa-platform-testnet.nerochain.io/
 - Paymaster API(AWS ECS Fargate): https://paymaster.nerochain.io
 - Bundler: https://bundler.service.nerochain.io
-- PriceService(Temporary): https://zktrade.net/supported_tokens_dev
+- PriceService(Temporary): https://zktrade.net/supported_tokens_testnet
 
 # Contract Addresses:
 - Multicall: 0x343A0DdD8e58bEaf29d69936c82F1516C6677B0E
@@ -17,9 +17,11 @@
 - AccountFactory: 0x9406Cc6185a346906296840746125a0E44976454
 - Paymaster: 0xC42E90D29D478ccFeCC28d3B838824E57e51F284
 
-# Tokens Addresses(Freely mintable by call function mint(address to, uint256 amount)):
-- DAI：0x3bc533583b5C977952249684837C47038051C68a
-- USDT：0x380C80BAed2f6dbD97554d38F5bD3778603AA150
-- TestToken：0xC86Fed58edF0981e927160C50ecB8a8B05B32fed
-- CustomToken：0x5d0E342cCD1aD86a16BfBa26f404486940DBE345
+# Faucet: https://faucet-testnet.nerochain.io
+- USDT: 0x1dA998CfaA0C044d7205A17308B20C7de1bdCf74
+- USDC: 0xC86Fed58edF0981e927160C50ecB8a8B05B32fed
+- DAI: 0x5d0E342cCD1aD86a16BfBa26f404486940DBE345
+
+# Test Token(Freely mintable by call function mint(address to, uint256 amount)):
+- TestToken: 0xA919e465871871F2D1da94BccAF3acaF9609D968
 
