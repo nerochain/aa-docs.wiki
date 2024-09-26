@@ -1,14 +1,13 @@
 # Testnet Chain
 - RPC: https://rpc-testnet.nerochain.io
 - ChainID:  689
-
-# URLs
 - Explorer: https://testnet.neroscan.io
-- Explorer API: https://api.testnet.neroscan.io
-- Platform(AWS Amplify): https://aa-platform-testnet.nerochain.io/
-- Platform API: https://api-aa-platform-testnet.nerochain.io/
-- Paymaster API(AWS ECS Fargate): https://paymaster-testnet.nerochain.io
-- Bundler: https://bundler.service.nerochain.io
+
+# AA URLs
+- Platform-Frontend(AWS Amplify): https://aa-platform-testnet.nerochain.io/
+- Platform-API: https://api-aa-platform-testnet.nerochain.io/
+- Paymaster RPC: https://paymaster-testnet.nerochain.io
+- Bundler RPC: https://bundler.service.nerochain.io
 - PriceService(Temporary): https://zktrade.net/supported_tokens_testnet
 
 # Contract Addresses:
