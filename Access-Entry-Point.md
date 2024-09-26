@@ -7,7 +7,7 @@
 - Explorer API: https://api.testnet.neroscan.io
 - Platform(AWS Amplify): https://aa-platform-testnet.nerochain.io/
 - Platform API: https://api-aa-platform-testnet.nerochain.io/
-- Paymaster API(AWS ECS Fargate): https://paymaster.nerochain.io
+- Paymaster API(AWS ECS Fargate): https://paymaster-testnet.nerochain.io
 - Bundler: https://bundler.service.nerochain.io
 - PriceService(Temporary): https://zktrade.net/supported_tokens_testnet
 
