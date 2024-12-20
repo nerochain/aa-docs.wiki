@@ -28,8 +28,8 @@
 - Explorer: https://testnet.neroscan.io
 
 ## Testnet AA URLs
-- Platform-Frontend(AWS Amplify): https://aa-platform-testnet.nerochain.io
-- Platform-API: https://api-aa-platform-testnet.nerochain.io
+- Platform-Frontend: https://aa-platform.nerochain.io/
+- Platform-API: https://api-aa-platform.nerochain.io/
 - Paymaster RPC: https://paymaster-testnet.nerochain.io
 - Bundler RPC: https://bundler.service.nerochain.io
 - PriceService(Temporary): https://zktrade.net/supported_tokens_testnet
